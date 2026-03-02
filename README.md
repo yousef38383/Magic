@@ -9,10 +9,10 @@
 **Author:** Dr. Abdul Mohsen bin Muhammad Al-Qasim
 
 **الناشر:** غير محدد  
-**Publisher:** غير محدد
+**Publisher:** Unknown
 
 **سنة النشر:** 1444هـ - 2022م  
-**Year:** 1444هـ - 2022م
+**Year:** 1444 AH - 2022 CE
 
 ## نبذة عن الكتاب / About the Book
 
@@ -31,8 +31,3 @@ Magic, Islamic Exorcism, Islamic Creed
 ## الكلمات المفتاحية / Keywords
 
 السحر, التحصن, الحل, العقيدة, الرقية
-
----
-
-*تم إنشاء هذا المستودع تلقائياً باستخدام الذكاء الاصطناعي*  
-*This repository was automatically created using AI*
